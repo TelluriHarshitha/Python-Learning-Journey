@@ -1,5 +1,6 @@
 def find_max(n):
-  if len(x)>=1:
+  if len(n)>=1:
+    max=n[0]
     for i in n:
       if i>max:
         max=i
