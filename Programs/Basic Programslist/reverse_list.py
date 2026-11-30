@@ -1,3 +1,4 @@
+#using two pointer approach
 def reverselist(n):
   s=0
   e=len(n)-1
