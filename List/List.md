@@ -14,5 +14,7 @@ list has 11 in-buit functions.
 8.copy()
 
 9.index(value) --[x=[10,20,30,10]  x.index(10) output--1]
+
 10.count()
+
 11.reverse()
