@@ -8,4 +8,5 @@ def find_element(arr,target):
   return 'Not Found'
 arr=[12,43,6,2,16,8,46]
 target=56
-find_element(arr,target)
+res=find_element(arr,target)
+print(res)
