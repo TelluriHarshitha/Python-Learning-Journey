@@ -2,7 +2,7 @@
 it is useful on sorted and unsorted  and best for the smallest set of list --but the time complexity is large O(n)'''
 
 def find_element(arr,target): 
-  for i in range(0,len(arr)):
+  for i in range(0,len(arr)): 
     if arr[i]==target:
       return 'Found'
   return 'Not Found'
